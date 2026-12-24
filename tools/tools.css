@@ -64,3 +64,4 @@ footer a{color:var(--ink-soft)}
 .kicker{display:flex;align-items:center;gap:12px}
 .kicker img{border-radius:14px}
 @media(max-width:480px){.brand{font-size:19px}.nav nav{gap:12px}.shots img{height:360px}}
+.app .btn.ghost{background:transparent;color:#fff!important;border:1.5px solid #fff}
